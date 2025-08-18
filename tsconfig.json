@@ -11,6 +11,7 @@
     "isolatedModules": false,
     "verbatimModuleSyntax": false,
     "moduleDetection": "auto"
+    
   },
   "include": ["src/**/*"]
 }
